@@ -1,0 +1,30 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": [
+          "7XTVQ83F5P.com.aimoa.app"
+        ],
+        "components": [
+          {
+            "/": "/apps/aimoa/share/*.png",
+            "exclude": true,
+            "comment": "Do not intercept OG images"
+          },
+          {
+            "/": "/apps/aimoa/share/*.css",
+            "exclude": true
+          },
+          {
+            "/": "/apps/aimoa/share/*.js",
+            "exclude": true
+          },
+          {
+            "/": "/apps/aimoa/share/*",
+            "comment": "Open Aimoa share links directly in app when installed"
+          }
+        ]
+      }
+    ]
+  }
+}
