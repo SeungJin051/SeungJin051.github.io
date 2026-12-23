@@ -5,28 +5,24 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>아이모아 (Aimoa) — 개인정보 처리방침</title>
   <meta name="description" content="아이모아(Aimoa) 개인정보 처리방침 — 수집 항목, 이용 목적, 앱 내 즉시 탈퇴 파기, 위치·알림·캘린더 권한 및 정보통신망법 제50조 안내." />
-  <link rel="stylesheet" href="../../assets/style.css" />
-  <style>
-    :root {
-      --accent: #ff6b57;
-      --accent-soft: rgba(255, 107, 87, 0.11);
-    }
-    @media (prefers-color-scheme: dark) {
-      :root {
-        --accent: #ff7f6d;
-        --accent-soft: rgba(255, 127, 109, 0.16);
-      }
-    }
-  </style>
+  <link rel="icon" type="image/png" href="../logo.png" />
+  <link rel="apple-touch-icon" href="../logo.png" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="아이모아" />
+  <meta property="og:title" content="아이모아 — 개인정보 처리방침" />
+  <meta property="og:description" content="아이모아(Aimoa)의 개인정보 수집 항목, 보유·즉시 파기 및 권한 안내입니다." />
+  <meta property="og:url" content="https://seungjin051.github.io/apps/aimoa/privacy/" />
+  <meta property="og:image" content="https://seungjin051.github.io/apps/aimoa/og-share.png" />
+  <link rel="stylesheet" href="../aimoa.css" />
 </head>
 <body>
   <main class="wrap">
     <header class="topbar">
       <a class="brand" href="../">
-        <span class="brand-mark">AM</span>
+        <img class="brand-logo" src="../logo.png" alt="아이모아 로고" width="34" height="34" />
         <span>아이모아 개인정보 처리방침</span>
       </a>
-      <nav class="pill-row" style="margin-top: 0;" aria-label="문서 바로가기">
+      <nav class="nav-links" aria-label="문서 바로가기">
         <a class="btn" href="../">고객 지원</a>
         <a class="btn" href="../terms/">이용약관</a>
       </nav>
@@ -34,7 +30,7 @@
 
     <span class="kicker">PRIVACY POLICY</span>
     <h1>아이모아 개인정보 처리방침</h1>
-    <p class="meta-line">시행일: 2026-12-01 · 개발자: SeungJin051</p>
+    <p class="meta-line">시행일: 2026-12-01 · 운영자: SeungJin051</p>
 
     <div class="card card-highlight">
       <h2>핵심 요약</h2>
@@ -96,6 +92,7 @@
     <div class="card">
       <h2>6. 개인정보 처리 위탁 및 외부 서비스 연동</h2>
       <ul>
+        <li><strong>카카오 (Kakao):</strong> 카카오 소셜 로그인(OAuth 인증) 및 주변 지원시설 지도(KakaoMap WebView SDK) 제공</li>
         <li><strong>Supabase (PostgreSQL / PostGIS / Auth / Edge Functions):</strong> 회원 인증 및 서비스 데이터 저장·처리</li>
         <li><strong>Expo Push Service / Apple APNs:</strong> 모바일 푸시 알림 전달</li>
         <li><strong>RevenueCat / Apple App Store:</strong> 인앱 정기구독(아이모아 플러스) 결제 검증 및 권한 동기화</li>
@@ -107,14 +104,14 @@
       <h2>7. 이용자의 권리 및 개인정보 보호 문의처</h2>
       <p>
         이용자는 언제든 앱 내에서 본인의 프로필·자녀·알림 정보를 조회·수정하거나 회원 탈퇴를 통해 개인정보 삭제를 요청할 수 있습니다.
-        개인정보 열람·정정·삭제 및 침해 관련 문의는 <a href="../">아이모아 고객 지원 페이지</a> 또는
-        <a href="https://github.com/SeungJin051/apps/issues/new?title=%5BAimoa+Privacy%5D+" rel="noopener">GitHub 공식 지원 창구</a>로 접수해 주세요.
+        개인정보 열람·정정·삭제 및 침해 관련 문의는 <a href="../#contact">아이모아 고객 지원 이메일 문의</a> 또는
+        <a href="mailto:seungjin051@gmail.com?subject=%5B%EC%95%84%EC%9D%B4%EB%AA%A8%EC%95%84%20%EA%B0%9C%EC%9D%B8%EC%A0%95%EB%B3%B4%20%EB%AC%B8%EC%9D%98%5D"><strong>seungjin051@gmail.com</strong></a>으로 접수해 주세요.
       </p>
     </div>
 
     <footer class="footer">
       <span>© 2026 SeungJin051 · 아이모아 (Aimoa)</span>
-      <span><a href="../">Support</a> · <a href="../terms/">Terms</a> · <a href="../../">All Apps</a></span>
+      <span><a href="../">고객 지원</a> · <a href="../terms/">이용약관</a> · <a href="../../">All Apps</a></span>
     </footer>
   </main>
 </body>
