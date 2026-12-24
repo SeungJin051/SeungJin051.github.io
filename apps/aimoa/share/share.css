@@ -1,0 +1,234 @@
+:root {
+  --bg-top: #fff9f5;
+  --bg-bottom: #ffece4;
+  --surface: #ffffff;
+  --surface-soft: #fdf7f4;
+  --ink: #191b1f;
+  --body: #4b5260;
+  --muted: #798190;
+  --border: #f0e3dd;
+  --accent: #ff6b57;
+  --accent-hover: #f25641;
+  --accent-soft: rgba(255, 107, 87, 0.11);
+  --shadow: 0 20px 50px rgba(255, 107, 87, 0.12);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg-top: #161413;
+    --bg-bottom: #1e1816;
+    --surface: #221f1d;
+    --surface-soft: #2a2623;
+    --ink: #f6f3f0;
+    --body: #c7c1ba;
+    --muted: #938c84;
+    --border: #342f2b;
+    --accent: #ff7f6d;
+    --accent-hover: #ff6b57;
+    --accent-soft: rgba(255, 127, 109, 0.16);
+    --shadow: 0 24px 56px rgba(0, 0, 0, 0.42);
+  }
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  min-height: 100%;
+  background: linear-gradient(165deg, var(--bg-top) 0%, var(--bg-bottom) 100%);
+  color: var(--ink);
+  font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Pretendard", "Noto Sans KR", "Segoe UI", Roboto, sans-serif;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  word-break: keep-all;
+}
+
+.page {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 28px 18px 40px;
+}
+
+.share-card {
+  width: 100%;
+  max-width: 440px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 26px;
+  padding: 28px 24px 24px;
+  box-shadow: var(--shadow);
+  text-align: center;
+}
+
+.brand-row {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 18px;
+  text-decoration: none;
+  color: var(--ink);
+  font-weight: 800;
+  font-size: 15px;
+  letter-spacing: -0.02em;
+}
+
+.brand-row img {
+  width: 30px;
+  height: 30px;
+  border-radius: 8px;
+  display: block;
+}
+
+.mascot-wrap {
+  width: 92px;
+  height: 92px;
+  margin: 0 auto 16px;
+  border-radius: 24px;
+  overflow: hidden;
+  box-shadow: 0 10px 26px rgba(255, 107, 87, 0.28);
+}
+
+.mascot-wrap img {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+.badge {
+  display: inline-block;
+  padding: 5px 12px;
+  border-radius: 999px;
+  background: var(--accent-soft);
+  color: var(--accent);
+  font-size: 12.5px;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+h1 {
+  margin: 0 0 10px;
+  font-size: 22px;
+  line-height: 1.35;
+  letter-spacing: -0.03em;
+}
+
+.desc {
+  margin: 0 0 18px;
+  font-size: 14.5px;
+  color: var(--body);
+}
+
+.highlights {
+  list-style: none;
+  padding: 14px 16px;
+  margin: 0 0 22px;
+  background: var(--surface-soft);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  text-align: left;
+  display: grid;
+  gap: 8px;
+  font-size: 13.5px;
+  color: var(--body);
+}
+
+.highlights li {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+}
+
+.dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 999px;
+  background: var(--accent);
+  margin-top: 8px;
+  flex-shrink: 0;
+}
+
+.cta-stack {
+  display: grid;
+  gap: 10px;
+}
+
+.cta-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  padding: 14px 18px;
+  border-radius: 14px;
+  font-size: 15px;
+  font-weight: 800;
+  text-decoration: none;
+  transition: transform 0.12s ease, background 0.15s ease, border-color 0.15s ease, box-shadow 0.15s ease;
+  cursor: pointer;
+}
+
+.cta-btn:active {
+  transform: scale(0.985);
+}
+
+.cta-primary {
+  background: var(--accent);
+  color: #ffffff;
+  border: 1px solid var(--accent);
+  box-shadow: 0 8px 18px rgba(255, 107, 87, 0.25);
+}
+
+.cta-primary:hover {
+  background: var(--accent-hover);
+  border-color: var(--accent-hover);
+}
+
+.cta-secondary {
+  background: var(--surface-soft);
+  color: var(--ink);
+  border: 1px solid var(--border);
+}
+
+.cta-secondary:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+.cta-secondary.is-highlighted {
+  border-color: var(--accent);
+  background: var(--accent-soft);
+  color: var(--accent);
+}
+
+.install-hint {
+  margin: 12px 0 0;
+  font-size: 12.5px;
+  color: var(--muted);
+  min-height: 18px;
+}
+
+.footer-links {
+  margin-top: 20px;
+  font-size: 12px;
+  color: var(--muted);
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+}
+
+.footer-links a {
+  color: var(--muted);
+  text-decoration: none;
+}
+
+.footer-links a:hover {
+  color: var(--accent);
+  text-decoration: underline;
+}
