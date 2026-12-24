@@ -10,7 +10,7 @@
 - **아이모아 (Aimoa) 지원:** https://seungjin051.github.io/apps/aimoa/
 - **아이모아 (Aimoa) 개인정보 처리방침:** https://seungjin051.github.io/apps/aimoa/privacy/
 - **아이모아 (Aimoa) 이용약관 (EULA):** https://seungjin051.github.io/apps/aimoa/terms/
-- **공용 문의 / 버그 제보:** https://github.com/SeungJin051/apps/issues
+- **공용 문의 / 버그 제보:** https://github.com/SeungJin051/SeungJin051.github.io/issues
 
 ## 새 앱 추가 방법 (1분)
 
