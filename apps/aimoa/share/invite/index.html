@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>아이모아 — 배우자 가족 공유 초대장이 도착했어요</title>
+  <meta name="description" content="초대 코드 하나로 우리 아이 맞춤 지원금·구비서류 체크·신청 현황을 부부가 함께 관리해 보세요." />
+  <link rel="icon" type="image/png" href="../../logo.png" />
+  <link rel="apple-touch-icon" href="../../logo.png" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="아이모아" />
+  <meta property="og:locale" content="ko_KR" />
+  <meta property="og:title" content="아이모아 — 배우자 가족 공유 초대장이 도착했어요" />
+  <meta property="og:description" content="초대 코드 하나로 우리 아이 맞춤 지원금·구비서류 체크·신청 현황을 부부가 함께 관리해 보세요." />
+  <meta property="og:url" content="https://seungjin051.github.io/apps/aimoa/share/invite/" />
+  <meta property="og:image" content="https://seungjin051.github.io/apps/aimoa/share/og-policy.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="아이모아 — 배우자 가족 공유 초대장이 도착했어요" />
+  <meta name="twitter:description" content="초대 코드 하나로 우리 아이 맞춤 지원금·구비서류 체크·신청 현황을 부부가 함께 관리해 보세요." />
+  <meta name="twitter:image" content="https://seungjin051.github.io/apps/aimoa/share/og-policy.png" />
+  <link rel="stylesheet" href="../share.css" />
+  <style>
+    .invite-code-box {
+      display: none;
+      margin: 18px 0 6px;
+      padding: 16px 14px;
+      border-radius: 14px;
+      background: #FFF3F1;
+      border: 1px solid #FFE3DF;
+      text-align: center;
+    }
+    .invite-code-box.is-visible {
+      display: block;
+    }
+    .invite-code-label {
+      font-size: 12px;
+      font-weight: 600;
+      color: #B53525;
+      margin-bottom: 6px;
+    }
+    .invite-code-value {
+      font-size: 28px;
+      font-weight: 800;
+      letter-spacing: 0.14em;
+      color: #191B1F;
+      font-variant-numeric: tabular-nums;
+      margin-bottom: 10px;
+    }
+    .invite-copy-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      border: 1px solid #FFC5BD;
+      background: #FFFFFF;
+      color: #B53525;
+      font-size: 13px;
+      font-weight: 700;
+      border-radius: 10px;
+      padding: 8px 16px;
+      cursor: pointer;
+    }
+    .invite-copy-status {
+      font-size: 12px;
+      color: #606874;
+      margin-top: 6px;
+      min-height: 16px;
+    }
+  </style>
+</head>
+<body>
+  <main class="page">
+    <section class="share-card">
+      <a class="brand-row" href="../../">
+        <img src="../../logo.png" alt="아이모아 로고" width="30" height="30" />
+        <span>아이모아</span>
+      </a>
+
+      <div class="mascot-wrap">
+        <img src="../../logo.png" alt="아이모아 앱 아이콘" width="92" height="92" />
+      </div>
+
+      <span class="badge">부부 1:1 가족 공유</span>
+      <h1>배우자가 가족 공유 초대장을<br />보냈어요</h1>
+      <p class="desc">
+        초대 코드 하나로 우리 아이 맞춤 지원금, 구비서류 체크리스트, 신청 현황을 두 분이 함께 관리할 수 있어요.
+      </p>
+
+      <div id="inviteCodeBox" class="invite-code-box" aria-live="polite">
+        <div class="invite-code-label">6자리 가족 초대 코드 (24시간 유효 · 1회용)</div>
+        <div id="inviteCodeValue" class="invite-code-value"></div>
+        <button id="copyInviteCodeBtn" type="button" class="invite-copy-btn">초대 코드 복사하기</button>
+        <div id="copyStatus" class="invite-copy-status"></div>
+      </div>
+
+      <ul class="highlights">
+        <li><span class="dot"></span><span>우리 아이 프로필 · 거주지 · 맞춤 지원금 자동 동기화</span></li>
+        <li><span class="dot"></span><span>찜 · 서류 체크 · 신청/수령 상태 실시간 함께 관리</span></li>
+        <li><span class="dot"></span><span>부부 중 1명만 아이모아 플러스여도 2명 모두 혜택 적용</span></li>
+        <li><span class="dot"></span><span>커뮤니티 닉네임과 작성 글·댓글은 철저히 비공개</span></li>
+      </ul>
+
+      <div class="cta-stack">
+        <a
+          id="openAppBtn"
+          class="cta-btn cta-primary"
+          href="aimoa://invite"
+          data-deep-link-base="aimoa://invite/"
+          data-needs-id="true"
+        >아이모아 앱으로 바로 열기</a>
+        <a
+          id="storeBtn"
+          class="cta-btn cta-secondary"
+          href="https://apps.apple.com/kr/app/id6845041461"
+          rel="noopener"
+        >App Store에서 무료로 받기</a>
+      </div>
+
+      <p id="installHint" class="install-hint"></p>
+
+      <footer class="footer-links">
+        <a href="../../">아이모아 안내</a>
+        <span>·</span>
+        <a href="../../privacy/">개인정보 처리방침</a>
+        <span>·</span>
+        <a href="../../terms/">이용약관</a>
+      </footer>
+    </section>
+  </main>
+  <script>
+    (function () {
+      var VALID_CODE_RE = /^[23456789ABCDEFGHJKMNPQRSTUVWXYZ]{6}$/i;
+      var params = new URLSearchParams(window.location.search);
+      var rawCode = (params.get('id') || params.get('code') || '').trim().toUpperCase();
+      if (!VALID_CODE_RE.test(rawCode)) return;
+
+      var boxEl = document.getElementById('inviteCodeBox');
+      var valueEl = document.getElementById('inviteCodeValue');
+      var copyBtn = document.getElementById('copyInviteCodeBtn');
+      var statusEl = document.getElementById('copyStatus');
+      if (!boxEl || !valueEl || !copyBtn) return;
+
+      valueEl.textContent = rawCode.slice(0, 3) + ' · ' + rawCode.slice(3);
+      boxEl.classList.add('is-visible');
+
+      copyBtn.addEventListener('click', function () {
+        if (navigator.clipboard && typeof navigator.clipboard.writeText === 'function') {
+          navigator.clipboard.writeText(rawCode).then(function () {
+            if (statusEl) {
+              statusEl.textContent = '복사되었어요! 앱 설치 후 첫 화면이나 가족 공유에 붙여 넣어 주세요.';
+            }
+          }).catch(function () {
+            if (statusEl) {
+              statusEl.textContent = '위 6자리 코드를 길게 눌러 복사해 주세요: ' + rawCode;
+            }
+          });
+        } else if (statusEl) {
+          statusEl.textContent = '위 6자리 코드를 앱에 입력해 주세요: ' + rawCode;
+        }
+      });
+    })();
+  </script>
+  <script src="../share.js"></script>
+</body>
+</html>
