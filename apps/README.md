@@ -13,6 +13,9 @@
 - **대리미 (Daerimi) 지원:** https://seungjin051.github.io/apps/daerimi/
 - **대리미 (Daerimi) 개인정보 처리방침:** https://seungjin051.github.io/apps/daerimi/privacy/
 - **대리미 (Daerimi) 이용약관:** https://seungjin051.github.io/apps/daerimi/terms/
+- **동리미 (Donglimi) 지원:** https://seungjin051.github.io/apps/donglimi/
+- **동리미 (Donglimi) 개인정보 처리방침:** https://seungjin051.github.io/apps/donglimi/privacy/
+- **동리미 (Donglimi) 이용약관:** https://seungjin051.github.io/apps/donglimi/terms/
 - **공용 문의 / 버그 제보:** https://github.com/SeungJin051/SeungJin051.github.io/issues
 
 ## 새 앱 추가 방법 (1분)
